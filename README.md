@@ -273,6 +273,7 @@ my LeetCode Solutions in c++.
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/VagadiyaSmit/leetcode-solution/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/VagadiyaSmit/leetcode-solution/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/VagadiyaSmit/leetcode-solution/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3894-traffic-signal-color](https://github.com/VagadiyaSmit/leetcode-solution/tree/master/3894-traffic-signal-color) |
 ## String Matching
 |  |
 | ------- |
@@ -323,6 +324,7 @@ my LeetCode Solutions in c++.
 | [3871-count-commas-in-range-ii](https://github.com/VagadiyaSmit/leetcode-solution/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/VagadiyaSmit/leetcode-solution/tree/master/3875-construct-uniform-parity-array-i) |
 | [3886-sum-of-sortable-integers](https://github.com/VagadiyaSmit/leetcode-solution/tree/master/3886-sum-of-sortable-integers) |
+| [3894-traffic-signal-color](https://github.com/VagadiyaSmit/leetcode-solution/tree/master/3894-traffic-signal-color) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -510,6 +512,7 @@ my LeetCode Solutions in c++.
 | [0067-add-binary](https://github.com/VagadiyaSmit/leetcode-solution/tree/master/0067-add-binary) |
 | [0258-add-digits](https://github.com/VagadiyaSmit/leetcode-solution/tree/master/0258-add-digits) |
 | [3498-reverse-degree-of-a-string](https://github.com/VagadiyaSmit/leetcode-solution/tree/master/3498-reverse-degree-of-a-string) |
+| [3894-traffic-signal-color](https://github.com/VagadiyaSmit/leetcode-solution/tree/master/3894-traffic-signal-color) |
 ## Combinatorics
 |  |
 | ------- |
