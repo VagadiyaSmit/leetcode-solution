@@ -434,6 +434,7 @@ my LeetCode Solutions in c++.
 ## Graph Theory
 |  |
 | ------- |
+| [1791-find-center-of-star-graph](https://github.com/VagadiyaSmit/leetcode-solution/tree/master/1791-find-center-of-star-graph) |
 | [3310-remove-methods-from-project](https://github.com/VagadiyaSmit/leetcode-solution/tree/master/3310-remove-methods-from-project) |
 ## Enumeration
 |  |
